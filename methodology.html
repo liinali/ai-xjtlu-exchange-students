@@ -112,6 +112,40 @@ p {
     font-size: 14px;
 }
 
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin: 24px 0;
+    align-items: start;
+}
+
+.chart-card {
+    background: #f4f7fb;
+    padding: 16px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.chart-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 12px;
+    border-radius: 5px;
+}
+
+.chart-card h3 {
+    margin: 5px 0 10px;
+    font-size: 17px;
+}
+
+.chart-card p {
+    color: #52677D;
+    font-size: 13px;
+    margin: 4px 0;
+}
+
 .highlight {
     background: #E8F0F8;
     border-left: 5px solid #527DA8;
@@ -199,7 +233,7 @@ footer strong {
     <div class="overview">
         <div class="overview-item">
             <strong>7</strong>
-            <span>Valid responses</span>
+            <span>Valid survey responses</span>
         </div>
 
         <div class="overview-item">
@@ -256,9 +290,9 @@ footer strong {
     <h2>3.2 Participants</h2>
 
     <p>
-        The survey included seven incoming exchange students. Most
-        respondents were between 20 and 24 years old (85.7%), while
-        one respondent was between 25 and 29 years old (14.3%).
+        The survey included seven incoming exchange students at XJTLU.
+        Most respondents were between 20 and 24 years old (85.7%),
+        while one respondent was between 25 and 29 years old (14.3%).
     </p>
 
     <p>
@@ -266,11 +300,38 @@ footer strong {
         two were postgraduate students (28.6%).
     </p>
 
+    <div class="chart-grid">
+
+        <div class="chart-card">
+            <h3>Age Group</h3>
+            <img src="images/age-group.png"
+                 alt="Distribution of participants by age group">
+            <p>Most respondents were between 20 and 24 years old.</p>
+        </div>
+
+        <div class="chart-card">
+            <h3>Level of Study</h3>
+            <img src="images/study-level.png"
+                 alt="Distribution of undergraduate and postgraduate participants">
+            <p>Five undergraduate and two postgraduate students.</p>
+        </div>
+
+    </div>
+
     <p>
         The questionnaire also asked whether participants used AI
         tools in their everyday lives. Four respondents answered yes
         (57.1%), while three answered no (42.9%).
     </p>
+
+    <div class="chart-grid">
+        <div class="chart-card">
+            <h3>Everyday AI Usage</h3>
+            <img src="images/ai-usage.png"
+                 alt="Everyday AI usage among survey participants">
+            <p>Four respondents reported using AI in everyday life.</p>
+        </div>
+    </div>
 
     <p>
         These characteristics provide some background for understanding
