@@ -2,77 +2,226 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Results | Exchange Students and AI</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f4f7fb;
-            color: #263445;
-            line-height: 1.7;
-        }
-        header {
-            background: #18365D;
-            color: white;
-            padding: 40px 10%;
-        }
-        nav {
-            background: white;
-            padding: 18px 10%;
-            border-bottom: 1px solid #dce5ef;
-        }
-        nav a {
-            color: #23466F;
-            text-decoration: none;
-            margin-right: 22px;
-            font-weight: bold;
-        }
-        main {
-            max-width: 1000px;
-            margin: 40px auto;
-            padding: 0 25px;
-        }
-        section {
-            background: white;
-            padding: 30px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-        }
-        h2 { color: #18365D; }
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 18px;
-        }
-        .stat {
-            background: #EAF1F8;
-            padding: 22px;
-            border-radius: 9px;
-            text-align: center;
-        }
-        .number {
-            font-size: 34px;
-            font-weight: bold;
-            color: #23466F;
-        }
-        .note {
-            color: #52677D;
-            font-size: 14px;
-        }
-        footer {
-            text-align: center;
-            padding: 25px;
-            color: #52677D;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Results | Exchange Students and AI at XJTLU</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #263445;
+    line-height: 1.7;
+}
+
+header {
+    background: #18365D;
+    color: white;
+    padding: 38px 20px;
+    text-align: center;
+}
+
+header h1 {
+    max-width: 900px;
+    margin: 0 auto 10px;
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+header p {
+    margin: 5px 0;
+    color: #DCEAF7;
+}
+
+nav {
+    background: #23466F;
+    padding: 14px 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 22px;
+}
+
+section {
+    background: white;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    border-radius: 9px;
+}
+
+h2 {
+    color: #18365D;
+    font-size: 23px;
+    margin-top: 0;
+    border-bottom: 2px solid #DCEAF7;
+    padding-bottom: 9px;
+}
+
+h3 {
+    color: #23466F;
+    font-size: 19px;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin: 12px 0;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 15px;
+    margin: 24px 0;
+}
+
+.stat {
+    background: #E8F0F8;
+    padding: 18px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 29px;
+    color: #18365D;
+}
+
+.stat span {
+    font-size: 13px;
+    color: #52677D;
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+    margin: 25px 0;
+    align-items: start;
+}
+
+.chart-card {
+    background: #f4f7fb;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 0;
+}
+
+.chart-card h3 {
+    margin: 4px 0 12px;
+    font-size: 18px;
+}
+
+.chart-card img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    margin: 0 auto 12px;
+    border-radius: 5px;
+}
+
+.chart-card p {
+    color: #52677D;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.highlight {
+    background: #E8F0F8;
+    border-left: 5px solid #527DA8;
+    padding: 18px 22px;
+    margin: 22px 0;
+    border-radius: 4px;
+}
+
+.highlight strong {
+    color: #18365D;
+}
+
+.comments {
+    background: #f4f7fb;
+    border-left: 4px solid #8FB5D8;
+    padding: 16px 20px;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+
+.comments p {
+    margin: 0;
+}
+
+.note {
+    color: #52677D;
+    font-size: 13px;
+}
+
+footer {
+    background: #18365D;
+    color: #DCEAF7;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+footer strong {
+    display: block;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    section {
+        padding: 22px 19px;
+    }
+
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>Survey Results</h1>
-    <p>What did the seven respondents tell us?</p>
+    <h1>Results</h1>
+    <p>AI Awareness, Student Experiences and Information Needs</p>
+    <p><strong>ADS401 – Evaluation Methods and Statistics</strong></p>
+    <p>Alina Gromova | Xi’an Jiaotong-Liverpool University | 2026/2027</p>
 </header>
 
 <nav>
@@ -86,125 +235,268 @@
 
 <main>
 
-    <section>
-        <h2>Key Numbers</h2>
-        <div class="stats">
-            <div class="stat">
-                <div class="number">7</div>
-                Valid responses
-            </div>
-            <div class="stat">
-                <div class="number">100%</div>
-                Aware of XJTLU AI tools
-            </div>
-            <div class="stat">
-                <div class="number">71%</div>
-                Had used the tools
-            </div>
-            <div class="stat">
-                <div class="number">0</div>
-                Preferred AI assistants for university information
-            </div>
+<section>
+    <h2>4. Results</h2>
+
+    <p>
+        This section presents the findings from the seven valid survey
+        responses. The results cover students' awareness and use of
+        XJTLU AI tools, their information and support needs, and their
+        preferred ways of accessing university information.
+    </p>
+
+    <div class="stats">
+        <div class="stat">
+            <strong>7</strong>
+            <span>Survey respondents</span>
         </div>
-    </section>
 
-    <section>
-        <h2>1. Participants and Everyday AI Use</h2>
-        <p>
-            Most respondents were between 20 and 24 years old,
-            and five of the seven participants were undergraduate
-            students.
-        </p>
-        <p>
-            Four respondents reported using AI tools in everyday
-            life, while three said they did not.
-        </p>
-    </section>
+        <div class="stat">
+            <strong>100%</strong>
+            <span>Aware of XJTLU AI tools</span>
+        </div>
 
-    <section>
-        <h2>2. Awareness and Experience</h2>
-        <p>
-            All seven respondents had heard about AI tools
-            provided by XJTLU, including tools introduced
-            by professors. However, only five had actually
-            used them.
-        </p>
-        <p>Among the five users:</p>
-        <ul>
-            <li>3 reported a somewhat positive experience.</li>
-            <li>1 reported a neutral experience.</li>
-            <li>1 reported a somewhat negative experience.</li>
-        </ul>
-        <p>
-            The two non-users selected reasons including a
-            preference for other tools or methods and not
-            having needed the university tools.
-        </p>
-        <p class="note">
-            Multiple answers were allowed for the reasons for non-use.
-        </p>
-    </section>
+        <div class="stat">
+            <strong>71.4%</strong>
+            <span>Had tried the tools</span>
+        </div>
+    </div>
+</section>
 
-    <section>
-        <h2>3. Information and Support Needs</h2>
-        <p>Students selected the following information needs:</p>
-        <ul>
-            <li>Living in China: 4 selections.</li>
-            <li>University services and facilities: 3 selections.</li>
-            <li>General university information: 2 selections.</li>
-            <li>Administrative procedures: 2 selections.</li>
-            <li>Not sure: 2 selections.</li>
-            <li>Satisfied with current information: 1 selection.</li>
-        </ul>
-        <p>
-            Practical information about living in China was
-            the most frequently selected category.
-        </p>
-    </section>
+<section>
+    <h2>4.1 Awareness and Use of XJTLU AI Tools</h2>
 
-    <section>
-        <h2>4. Preferred Information Channels</h2>
-        <p>
-            Direct assistance from university staff and the
-            university website were among the most popular
-            options.
-        </p>
-        <p>
-            Interestingly, nobody selected an AI assistant
-            as their preferred way of accessing university
-            information.
-        </p>
-    </section>
+    <p>
+        The first part of the questionnaire focused on students'
+        awareness of AI tools provided by XJTLU, including tools
+        introduced by professors.
+    </p>
 
-    <section>
-        <h2>5. Additional Student Comments</h2>
+    <p>
+        All seven respondents (100%) had heard about these tools.
+        This suggests that awareness was high among the students
+        who participated in the survey.
+    </p>
+
+    <p>
+        However, awareness did not automatically lead to use.
+        Five respondents (71.4%) had tried the tools, while
+        two (28.6%) had not.
+    </p>
+
+    <div class="stats">
+        <div class="stat">
+            <strong>7/7</strong>
+            <span>Had heard about university AI tools</span>
+        </div>
+
+        <div class="stat">
+            <strong>5/7</strong>
+            <span>Had tried the tools</span>
+        </div>
+
+        <div class="stat">
+            <strong>2/7</strong>
+            <span>Had not tried the tools</span>
+        </div>
+    </div>
+
+    <h3>Experience with University AI Tools</h3>
+
+    <p>
+        The students who had used the tools were asked to describe
+        their experience. Three respondents selected "somewhat
+        positive", one selected "neutral", and one selected
+        "somewhat negative". Nobody selected either "very positive"
+        or "very negative".
+    </p>
+
+    <div class="chart-grid">
+        <div class="chart-card">
+            <h3>Reported Experience</h3>
+            <img src="images/experience.png"
+                 alt="Survey responses about experience with XJTLU AI tools">
+            <p>Responses from the five students who had used the tools.</p>
+        </div>
+    </div>
+
+    <p>
+        Overall, the responses suggest that experiences were mostly
+        neutral or positive, although not everyone was satisfied.
+    </p>
+
+    <h3>Reasons for Non-use</h3>
+
+    <p>
+        The two respondents who had not used the tools were also asked
+        why. A preference for other tools or methods received two
+        selections, while not having needed the tools received one
+        selection.
+    </p>
+
+    <p>
+        This suggests that not using a university AI tool does not
+        necessarily mean that students are unaware of it. Some
+        students know that the tools exist but simply choose other
+        options.
+    </p>
+    <p class="note">
+        Note: The reasons are reported as selections. They should not
+        be interpreted as a count of unique respondents.
+    </p>
+</section>
+
+<section>
+    <h2>4.2 Information and Support Needs</h2>
+
+    <p>
+        The second part of the questionnaire explored what information
+        students would like to access more easily.
+    </p>
+
+    <p>
+        The most common answer was information about living in China,
+        including accommodation, banking, transport and everyday
+        procedures. Four respondents selected this option.
+    </p>
+
+    <p>
+        University services and facilities were also mentioned by
+        three respondents. General university information and
+        administrative procedures each received two selections.
+        Two respondents were not sure what information they needed,
+        while one respondent said they were satisfied with the
+        information currently available.
+    </p>
+
+    <div class="chart-grid">
+        <div class="chart-card">
+            <h3>Information Needs</h3>
+            <img src="images/information-needs.png"
+                 alt="Information and support needs selected by exchange students">
+            <p>Practical information about living in China received the most selections.</p>
+        </div>
+    </div>
+
+    <p>
+        These answers suggest that exchange students may need support
+        with both university-related matters and everyday life in a
+        new country. Practical information about living in China was
+        particularly important in this small group.
+    </p>
+</section>
+
+<section>
+    <h2>4.3 Preferred Ways of Accessing Information</h2>
+
+    <p>
+        The questionnaire also asked how students would prefer to
+        access the information and assistance they needed.
+    </p>
+
+    <p>
+        The most popular options were direct help from university
+        staff and a university website with clear information and
+        instructions. Other options, including newsletters and
+        searchable information resources, received fewer selections.
+    </p>
+
+    <div class="chart-grid">
+        <div class="chart-card">
+            <h3>Preferred Information Channels</h3>
+            <img src="images/access-info.png"
+                 alt="Preferred channels for accessing university information">
+            <p>Traditional university information channels were preferred.</p>
+        </div>
+    </div>
+
+    <div class="highlight">
+        <strong>Notable finding:</strong> Nobody selected an AI assistant
+        as their preferred way of accessing university information.
+    </div>
+
+    <p>
+        This does not mean that students do not like AI or do not want
+        to use it. In fact, most respondents had already tried the
+        university's AI tools. However, when asked specifically about
+        receiving university information, they preferred more
+        traditional channels.
+    </p>
+
+    <p>
+        This suggests that students may have different expectations
+        depending on the purpose of the technology. They may find
+        AI tools useful for some tasks while still preferring a
+        university website or direct assistance when looking for
+        official information.
+    </p>
+</section>
+
+<section>
+    <h2>4.4 Additional Student Feedback</h2>
+
+    <p>
+        The questionnaire also included an opportunity for students
+        to leave additional comments. Three comments were received.
+    </p>
+
+    <div class="comments">
         <p>
-            Three respondents provided additional comments:
+            <strong>Personalisation:</strong> One respondent suggested
+            making the university AI assistant more personal, so that
+            it could provide information related to individual courses
+            and schedules.
         </p>
-        <ul>
-            <li>
-                One suggested personalising the university AI
-                assistant for individual courses and schedules.
-            </li>
-            <li>
-                One felt that AI was sometimes unnecessarily
-                included in university courses.
-            </li>
-            <li>
-                One mentioned restrictions when using Xipu AI
-                for certain topics.
-            </li>
-        </ul>
-        <p class="note">
-            These comments are individual examples, not
-            representative opinions of all exchange students.
+    </div>
+
+    <div class="comments">
+        <p>
+            <strong>Use in teaching:</strong> Another respondent felt
+            that AI was sometimes unnecessarily included in university
+            courses and did not always provide additional value.
         </p>
-    </section>
+    </div>
+
+    <div class="comments">
+        <p>
+            <strong>Restrictions:</strong> The third respondent
+            mentioned restrictions when using Xipu AI for certain topics.
+        </p>
+    </div>
+
+    <p>
+        Although these comments cannot be treated as representative
+        opinions, they provide examples of different student
+        expectations. They also show that students may have different
+        ideas about where AI is useful and how it should be integrated
+        into university life.
+    </p>
+</section>
+
+<section>
+    <h2>Summary of Findings</h2>
+
+    <ul>
+        <li>All seven respondents were aware of XJTLU AI tools.</li>
+        <li>Five respondents had tried the tools, with mostly neutral or positive experiences.</li>
+        <li>Practical information about living in China was the most frequently selected information need.</li>
+        <li>University staff assistance and the university website were preferred information channels.</li>
+        <li>No respondent selected an AI assistant as their preferred channel for university information.</li>
+    </ul>
+
+    <p>
+        These findings provide the basis for the interpretation,
+        recommendations and limitations discussed in the next section.
+    </p>
+</section>
 
 </main>
 
 <footer>
-    Alina Gromova · ADS401 – Evaluation Methods and Statistics
+    <strong>Alina Gromova</strong>
+    ADS401 – Evaluation Methods and Statistics<br>
+    Xi’an Jiaotong-Liverpool University<br>
+    Academic Year 2026/2027
 </footer>
 
 </body>
