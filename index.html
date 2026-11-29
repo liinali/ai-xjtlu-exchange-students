@@ -2,67 +2,203 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exchange Students and AI at XJTLU</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f4f7fb;
-            color: #263445;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exchange Students and AI at XJTLU</title>
 
-        header {
-            background: #18365D;
-            color: white;
-            padding: 50px 10%;
-        }
+<style>
+* {
+    box-sizing: border-box;
+}
 
-        header h1 {
-            font-size: 38px;
-            margin-bottom: 10px;
-        }
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #263445;
+    line-height: 1.7;
+}
 
-        nav {
-            background: white;
-            padding: 18px 10%;
-            border-bottom: 1px solid #dce5ef;
-        }
+header {
+    background: #18365D;
+    color: white;
+    padding: 38px 20px;
+    text-align: center;
+}
 
-        nav a {
-            color: #23466F;
-            text-decoration: none;
-            margin-right: 22px;
-            font-weight: bold;
-        }
+header h1 {
+    max-width: 900px;
+    margin: 0 auto 10px;
+    font-size: 34px;
+    line-height: 1.3;
+}
 
-        main {
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 0 25px;
-        }
+header p {
+    margin: 5px 0;
+    color: #DCEAF7;
+}
 
-        section {
-            background: white;
-            padding: 30px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-        }
+nav {
+    background: #23466F;
+    padding: 14px 10px;
+    text-align: center;
+}
 
-        footer {
-            text-align: center;
-            padding: 25px;
-            color: #52677D;
-        }
-    </style>
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero-image {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    object-position: center 45%;
+    display: block;
+}
+
+.image-caption {
+    background: #e8f0f8;
+    color: #52677D;
+    text-align: right;
+    padding: 6px 6%;
+    font-size: 12px;
+}
+
+main {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 22px;
+}
+
+section {
+    background: white;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    border-radius: 9px;
+}
+
+h2 {
+    color: #18365D;
+    font-size: 23px;
+    margin-top: 0;
+    border-bottom: 2px solid #DCEAF7;
+    padding-bottom: 9px;
+}
+
+.question {
+    background: #E8F0F8;
+    border-left: 5px solid #527DA8;
+    padding: 20px 24px;
+    margin-top: 18px;
+    font-size: 19px;
+    font-weight: bold;
+    color: #18365D;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.stat {
+    background: #E8F0F8;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 32px;
+    color: #18365D;
+}
+
+.stat span {
+    font-size: 14px;
+    color: #52677D;
+}
+
+ul {
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 9px;
+}
+
+.report-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.report-links a {
+    display: block;
+    padding: 15px 18px;
+    background: #E8F0F8;
+    border-radius: 7px;
+    color: #18365D;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.report-links a:hover {
+    background: #DCEAF7;
+}
+
+footer {
+    background: #18365D;
+    color: #DCEAF7;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+footer strong {
+    display: block;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    section {
+        padding: 22px 19px;
+    }
+
+    .hero-image {
+        height: 230px;
+    }
+}
+</style>
 </head>
+
 <body>
 
 <header>
     <h1>Exchange Students and AI at XJTLU</h1>
     <p>Awareness, Use, and Student Needs</p>
-    <p>Research project · ADS401 · 2026/2027</p>
+    <p><strong>ADS401 – Evaluation Methods and Statistics</strong></p>
+    <p>Alina Gromova | Xi’an Jiaotong-Liverpool University | 2026/2027</p>
 </header>
 
 <nav>
@@ -74,36 +210,145 @@
     <a href="references.html">References</a>
 </nav>
 
+<img
+    class="hero-image"
+    src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/South_Campus_of_XJTLU.jpg/1280px-South_Campus_of_XJTLU.jpg"
+    alt="South Campus of Xi'an Jiaotong-Liverpool University"
+>
+
+<div class="image-caption">
+    XJTLU South Campus | Photograph by SCJiang,
+    licensed under CC BY-SA 4.0
+    (<a href="https://commons.wikimedia.org/wiki/File:South_Campus_of_XJTLU.jpg"
+    target="_blank">source</a>)
+</div>
+
 <main>
-    <section>
-        <h2>About the Research</h2>
-        <p>
-            This project explores exchange students' awareness and
-            use of AI tools at Xi'an Jiaotong-Liverpool University.
-            It also examines their information needs and preferred
-            ways of accessing university support.
-        </p>
-    </section>
 
-    <section>
-        <h2>Research Question</h2>
-        <p>
-            Are exchange students at XJTLU aware of existing AI tools,
-            and do these tools meet their needs?
-        </p>
-    </section>
+<section>
+    <h2>1. Introduction</h2>
 
-    <section>
-        <h2>Research at a Glance</h2>
-        <p><strong>7</strong> valid survey responses</p>
-        <p><strong>100%</strong> awareness of XJTLU AI tools</p>
-        <p><strong>71%</strong> had used the tools</p>
-    </section>
+    <p>
+        Artificial intelligence (AI) is becoming an increasingly common
+        part of higher education. Universities use AI-based tools to
+        support teaching, learning, research and communication. Students
+        can use these tools to find information, understand difficult
+        topics, organise their studies and complete academic tasks.
+        However, introducing new technology does not automatically mean
+        that students will use it or find it useful.
+    </p>
+
+    <p>
+        At Xi’an Jiaotong-Liverpool University (XJTLU), students have
+        access to different AI tools, including tools provided by the
+        university and tools introduced by professors. Students may have
+        different levels of awareness and experience with these tools.
+        Some may use them regularly, while others may prefer alternative
+        services or simply have no need for them.
+    </p>
+
+    <p>
+        This question is particularly relevant for exchange students.
+        They arrive at a new university and may be unfamiliar with its
+        systems, services and available resources. In addition to
+        academic information, they may need practical guidance about
+        living in China, accommodation, transport, university facilities
+        and administrative procedures.
+    </p>
+
+    <p>
+        This project explores exchange students’ awareness and
+        experience of university AI tools at XJTLU. It also examines
+        their information and support needs and how they prefer to
+        access university information.
+    </p>
+
+    <div class="question">
+        Research question:<br>
+        Are exchange students at XJTLU aware of existing AI tools,
+        and do these tools meet their needs?
+    </div>
+</section>
+
+<section>
+    <h2>Research Objectives</h2>
+
+    <p>The study has four main objectives:</p>
+
+    <ul>
+        <li>Explore students’ awareness and use of university-provided AI tools.</li>
+        <li>Understand students’ experiences with these tools.</li>
+        <li>Identify students’ information and support needs.</li>
+        <li>Explore their preferred ways of accessing university information.</li>
+    </ul>
+
+    <p>
+        Rather than evaluating the technical performance of AI systems,
+        this project focuses on students’ awareness, experiences and
+        preferences. It considers both the use of AI tools and the role
+        AI might play in providing information and support to exchange
+        students.
+    </p>
+</section>
+
+<section>
+    <h2>Study Overview</h2>
+
+    <div class="stats">
+        <div class="stat">
+            <strong>7</strong>
+            <span>Valid survey responses</span>
+        </div>
+
+        <div class="stat">
+            <strong>100%</strong>
+            <span>Aware of XJTLU AI tools</span>
+        </div>
+
+        <div class="stat">
+            <strong>71.4%</strong>
+            <span>Had tried the university AI tools</span>
+        </div>
+    </div>
+
+    <p>
+        An anonymous online questionnaire was used to collect responses
+        from incoming exchange students during the 2026/2027 academic
+        year. The responses were analysed using Python and Pandas.
+        Descriptive statistics, frequencies and percentages were used
+        to summarise the findings.
+    </p>
+
+    <p>
+        The study is exploratory. Its small sample does not represent
+        all exchange students at XJTLU, but it provides an initial
+        overview of their experiences and preferences.
+    </p>
+</section>
+
+<section>
+    <h2>Explore the Report</h2>
+
+    <p>
+        The full report is organised into the following sections:
+    </p>
+
+    <div class="report-links">
+        <a href="background.html">02 — Background and Related Work</a>
+        <a href="methodology.html">03 — Research Design and Methodology</a>
+        <a href="results.html">04 — Results and Findings</a>
+        <a href="discussion.html">05 — Discussion and Conclusion</a>
+        <a href="references.html">References</a>
+    </div>
+</section>
+
 </main>
 
 <footer>
-    <p>Alina Gromova · ADS401 – Evaluation Methods and Statistics</p>
-    <p>Xi'an Jiaotong-Liverpool University</p>
+    <strong>Alina Gromova</strong>
+    ADS401 – Evaluation Methods and Statistics<br>
+    Xi’an Jiaotong-Liverpool University<br>
+    Academic Year 2026/2027
 </footer>
 
 </body>
