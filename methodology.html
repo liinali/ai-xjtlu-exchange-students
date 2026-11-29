@@ -2,62 +2,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Methodology | Exchange Students and AI</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f4f7fb;
-            color: #263445;
-            line-height: 1.7;
-        }
-        header {
-            background: #18365D;
-            color: white;
-            padding: 40px 10%;
-        }
-        nav {
-            background: white;
-            padding: 18px 10%;
-            border-bottom: 1px solid #dce5ef;
-        }
-        nav a {
-            color: #23466F;
-            text-decoration: none;
-            margin-right: 22px;
-            font-weight: bold;
-        }
-        main {
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 0 25px;
-        }
-        section {
-            background: white;
-            padding: 30px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-        }
-        h2 { color: #18365D; }
-        .number {
-            font-size: 32px;
-            font-weight: bold;
-            color: #527DA8;
-        }
-        footer {
-            text-align: center;
-            padding: 25px;
-            color: #52677D;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Design and Methodology | Exchange Students and AI at XJTLU</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #263445;
+    line-height: 1.7;
+}
+
+header {
+    background: #18365D;
+    color: white;
+    padding: 38px 20px;
+    text-align: center;
+}
+
+header h1 {
+    max-width: 900px;
+    margin: 0 auto 10px;
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+header p {
+    margin: 5px 0;
+    color: #DCEAF7;
+}
+
+nav {
+    background: #23466F;
+    padding: 14px 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 22px;
+}
+
+section {
+    background: white;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    border-radius: 9px;
+}
+
+h2 {
+    color: #18365D;
+    font-size: 23px;
+    margin-top: 0;
+    border-bottom: 2px solid #DCEAF7;
+    padding-bottom: 9px;
+}
+
+h3 {
+    color: #23466F;
+    font-size: 19px;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin: 12px 0;
+}
+
+.overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.overview-item {
+    background: #E8F0F8;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.overview-item strong {
+    display: block;
+    color: #18365D;
+    font-size: 22px;
+}
+
+.overview-item span {
+    color: #52677D;
+    font-size: 14px;
+}
+
+.highlight {
+    background: #E8F0F8;
+    border-left: 5px solid #527DA8;
+    padding: 18px 22px;
+    margin: 22px 0;
+    border-radius: 4px;
+}
+
+.highlight strong {
+    color: #18365D;
+}
+
+ul {
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+footer {
+    background: #18365D;
+    color: #DCEAF7;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+footer strong {
+    display: block;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    section {
+        padding: 22px 19px;
+    }
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>Research Methodology</h1>
-    <p>How the survey was designed and analysed</p>
+    <h1>Research Design and Methodology</h1>
+    <p>Survey Design, Participants and Data Analysis</p>
+    <p><strong>ADS401 – Evaluation Methods and Statistics</strong></p>
+    <p>Alina Gromova | Xi’an Jiaotong-Liverpool University | 2026/2027</p>
 </header>
 
 <nav>
@@ -70,84 +183,167 @@
 </nav>
 
 <main>
-    <section>
-        <h2>Research Design</h2>
-        <p>
-            This project used an anonymous online questionnaire
-            created with Google Forms. The target group was
-            incoming exchange students at XJTLU during the
-            2026/2027 academic year.
-        </p>
-        <p>
-            The questionnaire explored students' awareness and
-            use of university AI tools, their experiences with
-            these tools, their information needs and their
-            preferred ways of accessing university support.
-        </p>
-    </section>
 
-    <section>
-        <h2>Participants</h2>
-        <p class="number">7 valid responses</p>
-        <p>
-            Seven exchange students completed the questionnaire.
-            The study used a small convenience sample, so the
-            results provide an exploratory overview rather than
-            a representative picture of all exchange students.
-        </p>
-    </section>
+<section>
+    <h2>3. Research Design and Methodology</h2>
 
-    <section>
-        <h2>Questionnaire Structure</h2>
-        <p>The questionnaire included questions about:</p>
-        <ul>
-            <li>Participants' background and everyday AI use.</li>
-            <li>Awareness of XJTLU-provided AI tools.</li>
-            <li>Experience with university AI tools.</li>
-            <li>Reasons for not using available tools.</li>
-            <li>University and everyday-life information needs.</li>
-            <li>Preferred ways of accessing information.</li>
-        </ul>
-        <p>
-            Some questions allowed multiple answers. Open-ended
-            questions also gave participants an opportunity
-            to provide additional comments.
-        </p>
-    </section>
+    <p>
+        This study used a small exploratory survey to collect information
+        about exchange students' awareness and experiences with AI tools
+        at Xi’an Jiaotong-Liverpool University (XJTLU). The research
+        focused on students' reported experiences, information needs
+        and preferences rather than the technical performance of AI
+        systems.
+    </p>
 
-    <section>
-        <h2>Data Analysis</h2>
-        <p>
-            Survey responses were exported from Google Forms
-            and organised using Python and the Pandas library.
-        </p>
-        <p>The analysis included:</p>
-        <ul>
-            <li>Checking and organising survey responses.</li>
-            <li>Calculating frequencies and percentages.</li>
-            <li>Summarising multiple-choice answers.</li>
-            <li>Creating charts to present the findings.</li>
-        </ul>
-        <p>
-            Descriptive statistics were used to summarise the
-            responses. No inferential statistical tests were
-            conducted.
-        </p>
-    </section>
+    <div class="overview">
+        <div class="overview-item">
+            <strong>7</strong>
+            <span>Valid responses</span>
+        </div>
 
-    <section>
-        <h2>Research Limitations</h2>
-        <ul>
-            <li>Small sample size (seven respondents).</li>
-            <li>Convenience sampling.</li>
-            <li>Limited detail in the questionnaire responses.</li>
-            <li>Results cannot be generalised to all exchange students.</li>
-        </ul>
-    </section>
+        <div class="overview-item">
+            <strong>Google Forms</strong>
+            <span>Survey platform</span>
+        </div>
+
+        <div class="overview-item">
+            <strong>Python</strong>
+            <span>Data analysis</span>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>3.1 Research Approach</h2>
+
+    <p>
+        An anonymous online questionnaire was created using Google Forms.
+        The target group was incoming exchange students at XJTLU during
+        the 2026/2027 academic year.
+    </p>
+
+    <p>
+        The questionnaire was designed to cover several aspects of
+        students' experiences with AI and their information needs.
+        It included questions about:
+    </p>
+
+    <ul>
+        <li>Participants' backgrounds and level of study.</li>
+        <li>Everyday use of AI tools.</li>
+        <li>Awareness of AI tools provided by XJTLU or introduced by professors.</li>
+        <li>Experience with university AI tools and reasons for non-use.</li>
+        <li>Information and support needs.</li>
+        <li>Preferred ways of accessing university information.</li>
+    </ul>
+
+    <p>
+        Some questions allowed participants to select more than one
+        answer. The questionnaire also included open-ended questions
+        where respondents could provide additional comments about
+        their experiences and expectations.
+    </p>
+
+    <div class="highlight">
+        <strong>Sample size:</strong> Seven valid responses were collected.
+        The study therefore provides an exploratory overview and should
+        not be considered representative of all exchange students at XJTLU.
+    </div>
+</section>
+
+<section>
+    <h2>3.2 Participants</h2>
+
+    <p>
+        The survey included seven incoming exchange students. Most
+        respondents were between 20 and 24 years old (85.7%), while
+        one respondent was between 25 and 29 years old (14.3%).
+    </p>
+
+    <p>
+        Five participants were undergraduate students (71.4%), and
+        two were postgraduate students (28.6%).
+    </p>
+
+    <p>
+        The questionnaire also asked whether participants used AI
+        tools in their everyday lives. Four respondents answered yes
+        (57.1%), while three answered no (42.9%).
+    </p>
+
+    <p>
+        These characteristics provide some background for understanding
+        participants' familiarity with AI before considering their
+        experiences with the university's tools.
+    </p>
+</section>
+
+<section>
+    <h2>3.3 Data Analysis</h2>
+
+    <p>
+        Survey responses were exported from Google Forms and analysed
+        using Python and the Pandas library.
+    </p>
+
+    <p>
+        The data were organised and checked before the results were
+        calculated. Descriptive statistics were used to summarise
+        the responses. Frequencies and percentages were calculated
+        for the main questions, and charts were created to present
+        the findings in a clear visual format.
+    </p>
+
+    <p>
+        For questions where participants could select several answers,
+        each selection was counted separately. Therefore, the total
+        number of selections does not necessarily represent the number
+        of individual participants.
+    </p>
+
+    <p>
+        Open-ended responses were reviewed to identify examples of
+        students' additional comments and expectations. These comments
+        were used to provide context for the quantitative findings
+        rather than to make general claims about all exchange students.
+    </p>
+
+    <div class="highlight">
+        <strong>Analytical approach:</strong> The analysis focused on
+        describing the responses through frequencies, percentages
+        and visualisations. It did not involve inferential statistical
+        tests or predictions because of the small sample size and
+        exploratory purpose of the study.
+    </div>
+</section>
+
+<section>
+    <h2>Methodological Considerations</h2>
+
+    <p>
+        The survey provides an initial overview of students' awareness,
+        reported use and preferences. However, the small sample and
+        exploratory design limit the conclusions that can be drawn.
+        The findings describe the responses of the participants and
+        cannot be generalised to the wider exchange student population.
+    </p>
+
+    <p>
+        The study also relies on self-reported information. It does
+        not measure the actual accuracy, usability or technical
+        performance of XJTLU's AI tools. These limitations are
+        considered further in the Discussion section.
+    </p>
+</section>
+
 </main>
 
 <footer>
-    Alina Gromova · ADS401 – Evaluation Methods and Statistics
+    <strong>Alina Gromova</strong>
+    ADS401 – Evaluation Methods and Statistics<br>
+    Xi’an Jiaotong-Liverpool University<br>
+    Academic Year 2026/2027
 </footer>
 
 </body>
